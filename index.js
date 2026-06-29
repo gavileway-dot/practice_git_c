@@ -15,9 +15,9 @@ const name = 'John';
 console.log(colors.yellow(greetings.sayHello(name)));
 console.log(colors.red(greetings.sayGoodbye(name)));
 
-const crypto = require('crypto');
+const crypt = require('crypto');
 
-const hash = crypto
+const hash = cryptc
     .createHash('sha256')
     .update('password')
     .digest('hex');
